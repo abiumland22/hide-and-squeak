@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f5f5f5;
+}
+.container {
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+/* Timer display styling */
+.time {
+    font-size: 120px;
+    margin: 20px 0;
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+/* Themes for different modes */
+.pomodoro {
+    background-color: #4E8AF7; /* Blue */
+}
+.short-break {
+    background-color: #22A699; /* Teal */
+}
+.long-break {
+    background-color: #7B66FF; /* Purple */
+}
+
+
