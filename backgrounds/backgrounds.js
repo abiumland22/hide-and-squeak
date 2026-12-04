@@ -20,9 +20,9 @@
 (function(){
   var clickCount = 0;
   var backgroundImg = [
-   'images/beachbg3.jpg',
-   'images/beachbg4.3.jpg',
-   'images/beachbg5.jpg'
+   'images/beachbg.jpg',
+   'images/beachbg2.jpg',
+   'images/beachbg3.jpg'
   ];
 
 
