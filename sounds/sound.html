@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control a sound</title>
+    <link rel="stylesheet" href="sound.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="sound.js" defer></script>
+</head>
+<body>
+    <audio id="beach" src="beach.mp3" preload="metadata"></audio>
+    <audio id="forest" src="forest.mp3" preload="metadata"></audio>
+    <audio id="cafe" src="cafe.mp3" preload="metadata"></audio>
+    <audio id="city" src="city.mp3" preload="metadata"></audio>
+
+    <div class="controls">
+        <button id="play-beach" type="button">Beach</button>
+        <button id="play-forest" type="button">Forest</button>
+        <button id="play-cafe" type="button">Cafe</button>
+        <button id="play-city" type="button">City</button>
+
+
+        <button id="pause-button" type="button">Pause</button>
+        <button id="stop-button" type="button">Stop</button>
+    </div>
+    <p id="status" aria-live="polite">Not playing.</p>
+</body>
+</html>
