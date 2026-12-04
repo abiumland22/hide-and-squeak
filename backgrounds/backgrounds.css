@@ -1,0 +1,66 @@
+  
+  button {
+  font-size: 25px ;
+  border-radius: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+  background-color: rgb(246, 156, 175);
+
+
+   
+}
+sticky notes
+*{
+  margin:auto;
+  padding:0;
+}
+
+
+.darkBlue {
+    position:absolute;
+  background-color: #8fb8f6;
+  width:250px;
+  height:250px;
+  font-size:20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-indent:1px;
+  -webkit-box-shadow: 1px 1px 10px #888888;
+  box-shadow: 1px 1px 10px #888888;
+}
+
+
+.lightBlue {
+ width:250px;
+ height:235px;
+ background-color: #7198d1;
+ margin-top:1px;
+}
+
+  
+textarea {
+  margin-left:2px;
+  
+  margin-top:5px;
+    background-color:transparent;
+    border:none;
+    overflow: hidden;
+    outline:none;
+   
+}
+
+
+.index {
+    z-index: 5;
+}
+
+
+.close {
+  border: thin solid black;
+  width:7px;
+  height:7px;
+  padding:0;
+  line-height:2pt;
+  float:right;
+    margin-top:3px;
+    margin-right:2px;
+    font-size:13px;
+}
