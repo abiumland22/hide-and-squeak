@@ -1,96 +1,54 @@
-document.addEventListener('DOMContentLoaded', () => {
-    const container = document.getElementById('container');
-    const timeDisplay = document.getElementById('time');
-    const startBtn = document.getElementById('start-btn');
-    const resetBtn = document.getElementById('reset-btn');
-    const tabs = document.querySelectorAll('.tab');
-   
- let timer;
-    let minutes = 25;
-    let seconds = 0;
-    let isRunning = false;
-   
-    // Mode durations in minutes
-    const modes = {
-        'pomodoro': 25,
-        'short-break': 5,
-        'long-break': 15
-    };
-   
-    // Initialize timer display
-    updateDisplay();
-   
-    // Tab click event
-    tabs.forEach(tab => {
-        tab.addEventListener('click', () => {
-            const mode = tab.dataset.mode;
-           
-            // Remove active class from all tabs
-            tabs.forEach(t => t.classList.remove('active'));
-           
-            // Add active class to clicked tab
-            tab.classList.add('active');
-           
-            // Change container class for styling
-            container.className = `container ${mode}`;
-           
-            // Reset timer
-            clearInterval(timer);
- isRunning = false;
-            minutes = modes[mode];
-            seconds = 0;
-            startBtn.textContent = 'START';
-           
-            // Update display
-            updateDisplay();
-        });
-    });
-   
-    // Helper function to update time display
-    function updateDisplay() {
-        timeDisplay.textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
-    }
-});
+const bells = new Audio("./sounds/bell.wav");
+const startBtn = document.querySelector(".btn-start");
+const session = document.querySelector(".minutes");
+let myInterval;
+let state = true;
+let totalSeconds;
 
 
+const appTimer = () => {
+  const sessionAmount = Number.parseInt(session.textContent);
 
 
-// Start/Pause button click event
-startBtn.addEventListener('click', () => {
-    if (isRunning) {
-        // Pause timer
-        clearInterval(timer);
-        isRunning = false;
-        startBtn.textContent = 'START';
-    } else {
-        // Start timer
-        isRunning = true;
-        startBtn.textContent = 'PAUSE';
-       
-        timer = setInterval(() => {
-            // Decrease time
-            if (seconds === 0) {
-                if (minutes === 0) {
-                    // Timer complete
-                    clearInterval(timer);
-                    isRunning = false;
-                    startBtn.textContent = 'START';
-                   
-                    // Play sound
-const audio = new Audio('https://assets.mixkit.co/sfx/preview/mixkit-alarm-digital-clock-beep-989.mp3');
-                    audio.play();
-                   
-                    return;
-                }
-                minutes--;
-                seconds = 59;
-            } else {
-                seconds--;
-            }
-           
-            updateDisplay();
-        }, 1000);
-    }
-});
+  if (state) {
+    state = false;
+    totalSeconds = sessionAmount * 60;
+
+
+    const updateSeconds = () => {
+  const minuteDiv = document.querySelector(".minutes");
+  const secondDiv = document.querySelector(".seconds");
+
+
+  totalSeconds--;
+
+
+  let minutesLeft = Math.floor(totalSeconds / 60);
+  let secondsLeft = totalSeconds % 60;
+
+
+  if (secondsLeft < 10) {
+    secondDiv.textContent = "0" + secondsLeft;
+  } else {
+    secondDiv.textContent = secondsLeft;
+  }
+  minuteDiv.textContent = `${minutesLeft}`;
+
+
+  if (minutesLeft === 0 && secondsLeft === 0) {
+    bells.play();
+    clearInterval(myInterval);
+  }
+};
+
+
+    myInterval = setInterval(updateSeconds, 1000);
+  } else {
+    alert("Session has already started.");
+  }
+};
+
+
+startBtn.addEventListener("click", appTimer);
 
 
