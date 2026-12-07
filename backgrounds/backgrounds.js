@@ -96,4 +96,29 @@ $('.darkBlue').live("click", function() {
 });
 
 
+// sounds
+// jQuery returns a collection; [0] gets the audio element itself.
+let sound1 = $("#beach")[0];
+let sound2 = $("#forest")[0];
+let sound3 = $("#cafe")[0];
+let sound4 = $("#city")[0];
+
+// .click(...) runs this function when Play is clicked.
+$("#play-beach").click(function () {
+    sound1.play(); // Start or resume from the current position.
+});
+
+$("#play-forest").click(function () {
+    sound2.play(); // Start or resume from the current position.
+});
+
+$("#play-cafe").click(function () {
+    sound3.play(); // Start or resume from the current position.
+});
+
+$("#play-city").click(function () {
+    sound4.play(); // Start or resume from the current position.
+});
+
+
 
