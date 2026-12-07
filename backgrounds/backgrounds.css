@@ -8,7 +8,7 @@
 
    
 }
-//sticky notes
+/* sticky notes */
 *{
   margin:auto;
   padding:0;
@@ -65,7 +65,7 @@ textarea {
     font-size:13px;
 }
 
-//timer
+/* timer */
 html {
   font-family: "Fira Sans", sans-serif;
   font-size: 50px;
