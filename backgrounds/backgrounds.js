@@ -39,7 +39,22 @@
 
 
 //cityscape
+(function(){
+  var clickCount = 0;
+  var backgroundImg = [
+   'citybg.jpg',
+   'citybg2.jpg',
+   'citybg3.jpg'
+  ];
 
+
+  $("#div4").on('click', function(){
+    var i = clickCount % backgroundImg.length;
+    $('body').css('background-image', 'url(' + backgroundImg[i] + ')');
+    clickCount++;
+  })
+  .click();
+})();
 
 //sticky notes
 function limitTextareaLine(e) {
