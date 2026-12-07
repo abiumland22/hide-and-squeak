@@ -7,7 +7,7 @@
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <!-- Overall title of your page -->
-   <title>Study Timer</title>
+   <title>CLOCKED IN</title>
    <!-- Link to external CSS file -->
    <link rel="stylesheet" href="backgrounds.css">
    <!-- jQuery library -->
@@ -52,6 +52,26 @@
    <div id="div5"></div>
     <button id="note-button"> new sticky note </button>
    <div id="one">
+
+   <!---sounds-->
+<div class="sounds"> 
+    <audio id="beach" src="beach.mp3" preload="metadata"></audio>
+    <audio id="forest" src="forest.mp3" preload="metadata"></audio>
+    <audio id="cafe" src="cafe.mp3" preload="metadata"></audio>
+    <audio id="city" src="city.mp3" preload="metadata"></audio>
+</div>
+
+    <div class="controls">
+        <button id="play-beach" type="button">Beach</button>
+        <button id="play-forest" type="button">Forest</button>
+        <button id="play-cafe" type="button">Cafe</button>
+        <button id="play-city" type="button">City</button>
+
+
+        <button id="pause-button" type="button">Pause</button>
+        <button id="stop-button" type="button">Stop</button>
+    </div>
+    <p id="status" aria-live="polite">Not playing.</p>
 </div>
 
 
