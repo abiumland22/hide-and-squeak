@@ -15,6 +15,8 @@
    <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8.16/jquery-ui.js"></script>
    <!-- Link to external JavaScript file -->
    <script src="backgrounds.js" DEFER></script>
+   
+   
 
 
 </head>
@@ -34,22 +36,57 @@
    </div>
    
    <div id="div3">
-      <button id="cafe-button"> cafe </button>
+      <button id="city-button"> cityscape </button>
       <img id="" src="" style="display:none">
+      <img id="citybg" src="citybg.jpg" style="display:none">
+      <img id="citybg" src="citybg2.jpg" style="display:none">
+      <img id="citybg" src="citybg3.jpg" style="display:none">
    </div>
 
 
    <div id="div4"></div>
-    <button id="city-button"> cityscape </button>
-    <img id="citybg" src="citybg.jpg" style="display:none">
-    <img id="citybg" src="citybg2.jpg" style="display:none">
-      <img id="citybg" src="citybg3.jpg" style="display:none">
+    <button id="cafe-button"> cafe </button>
+    
    </div>
 
    <div id="div5"></div>
     <button id="note-button"> new sticky note </button>
    <div id="one">
 </div>
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=EG+Garamond:wght@400;500;600;700&family=Fira+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="backgrounds.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="backgrounds.js" defer></script>
+  <title>Pomodoro App</title>
+   
+
+<div class="app-container">
+  <h1>pomodoro</h1>
+  <div class="app-message">press start to begin</div>
+  <div class="app-circle">
+    <div class="circle-shape">
+      <div class="semi-circle right-side circle-mask"></div>
+      <div class="semi-circle right-side circle"></div>
+      <div class="semi-circle left-side circle-mask"></div>
+      <div class="semi-circle left-side circle"></div>
+    </div>
+    <div class="app-counter-box">
+      <p><span class="minutes">25</span>:<span class="seconds">00</span></p>
+    </div>
+    <button class="btn-start">start</button>
+  </div>
+</div>
+
+
 
 
 

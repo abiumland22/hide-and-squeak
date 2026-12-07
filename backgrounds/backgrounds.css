@@ -8,7 +8,7 @@
 
    
 }
-sticky notes
+//sticky notes
 *{
   margin:auto;
   padding:0;
@@ -64,3 +64,126 @@ textarea {
     margin-right:2px;
     font-size:13px;
 }
+
+//timer
+html {
+  font-family: "Fira Sans", sans-serif;
+  font-size: 50px;
+  letter-spacing: 0.8px;
+  min-height: 100vh;
+  color: #d8e9ef;
+  
+}
+
+
+h1 {
+  margin: 0 auto 10px auto;
+  color: #d8e9ef;
+}
+
+
+p {
+  margin: 0;
+}
+
+
+.app-message {
+  height: 20px;
+  margin: 10px auto 20px auto;
+}
+
+
+.app-container {
+  width: 250px;
+  height: 420px;
+  margin: 40px auto;
+  text-align: center;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+
+.app-circle {
+  position: relative;
+  margin: 0 auto;
+  width: 200px;
+  height: 200px;
+}
+
+
+.circle-shape {
+  pointer-events: none;
+}
+
+
+.semi-circle {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  box-sizing: border-box;
+  border: solid 15px;
+}
+
+
+.left-side {
+  top: 0;
+  left: 0;
+  transform-origin: right center;
+  transform: rotate(0deg);
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-right: none;
+  z-index: 1;
+}
+
+
+.right-side {
+  top: 0;
+  left: 100px;
+  transform-origin: left center;
+  transform: rotate(0deg);
+  border-top-right-radius: 100px;
+  border-bottom-right-radius: 100px;
+  border-left: none;
+}
+
+
+.circle {
+  border-color: #ffc2e6;
+}
+
+
+.circle-mask {
+  border-color: #bb58ec;
+  ;
+}
+
+
+.app-counter-box {
+  font-family: "Droid Sans Mono", monospace;
+  font-size: 400%;
+  position: relative;
+  top: 50px;
+  color: #d8e9ef;
+}
+
+
+.btn-start {
+  position: relative;
+  top: 50px;
+  font-size: 300%;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  background: none;
+  outline: none;
+  color: #d8e9ef;
+}
+
+
+button:hover {
+  color: #90c0d1;
+}
+
+
+
