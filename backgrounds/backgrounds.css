@@ -6,7 +6,6 @@
   border-radius: 30px;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
   background-color: rgb(246, 170, 200);
- 
    
 }
 
@@ -80,14 +79,14 @@ html {
   font-size: 30px;
   letter-spacing: 0.8px;
   min-height: 50vh;
-  color: #d8e9ef;
+  color: #d7f7f6;
   
 }
 
 
 h1 {
   margin-left: -65px;
-  color: #d8e9ef;
+  color: #d7f7f6;
 }
 
 
@@ -115,6 +114,7 @@ p {
 .app-circle {
   position: relative;
   margin: 0 auto;
+  margin-left: -125px;
   width: 200px;
   height: 200px;
 
@@ -128,8 +128,8 @@ p {
 
 .semi-circle {
   position: absolute;
-  width: 300px;
-  height: 300px;
+  width: 350px;
+  height: 350px;
   box-sizing: border-box;
   border: solid 15px;
 
@@ -175,7 +175,7 @@ p {
   position: relative;
   top: 50px;
   color: #d8e9ef;
-  margin-left: -70px;
+  margin-left: 50px;
 }
 
 
@@ -189,12 +189,12 @@ p {
   background: none;
   outline: none;
   color: #d8e9ef;
-  margin-left: -70px;
+  margin-left: 70px;
 }
 
 
 button:hover {
-  color: #90c0d103;
+  color: #0f293203;
 }
 
 /* sounds */ 
