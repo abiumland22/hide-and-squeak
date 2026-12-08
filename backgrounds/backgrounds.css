@@ -25,7 +25,7 @@ margin-right: 300px;
 
 .darkBlue {
     position:absolute;
-  background-color: #f270cf;
+  background-color: rgb(246, 170, 200);
   width:250px;
   height:250px;
   font-size:20px;
@@ -33,14 +33,14 @@ margin-right: 300px;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   text-indent:1px;
   -webkit-box-shadow: 1px 1px 10px #888888;
-  box-shadow: 1px 1px 10px #888888;
+  box-shadow: 1px 1px 10px #090909;
 }
 
 
 .lightBlue {
  width:250px;
  height:235px;
- background-color: #fbabd7;
+ background-color:rgb(251, 199, 220);
  margin-top:1px;
 }
 
@@ -160,7 +160,7 @@ p {
 
 
 .circle {
-  border-color: #ffc2e6;
+  border-color:rgb(246, 170, 200);
 }
 
 
