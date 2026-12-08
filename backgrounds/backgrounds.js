@@ -52,7 +52,10 @@ const appTimer = () => {
 
 startBtn.addEventListener("click", appTimer);
 //backgrounds 
-
+let sound1 = $("#beach")[0];
+let sound2 = $("#forest")[0];
+let sound3 = $("#cafe")[0];
+let sound4 = $("#city")[0];
 //forest
 (function(){
   var clickCount = 0;
@@ -67,6 +70,9 @@ startBtn.addEventListener("click", appTimer);
     var i = clickCount % backgroundImg.length;
     $('body').css('background-image', 'url(' + backgroundImg[i] + ')');
     clickCount++;
+    $("#play-forest").click(function () {
+    sound2.play(); // Start or resume from the current position.
+});
   })
   .click();
 })();
@@ -85,6 +91,9 @@ startBtn.addEventListener("click", appTimer);
     var i = clickCount % backgroundImg.length;
     $('body').css('background-image', 'url(' + backgroundImg[i] + ')');
     clickCount++;
+    $("#play-beach").click(function () {
+    sound1.play(); // Start or resume from the current position.
+});
   })
   .click();
 })();
@@ -104,6 +113,9 @@ startBtn.addEventListener("click", appTimer);
     var i = clickCount % backgroundImg.length;
     $('body').css('background-image', 'url(' + backgroundImg[i] + ')');
     clickCount++;
+    $("#play-city").click(function () {
+    sound4.play(); // Start or resume from the current position.
+});
   })
   .click();
 })();
@@ -121,6 +133,9 @@ startBtn.addEventListener("click", appTimer);
     var i = clickCount % backgroundImg.length;
     $('body').css('background-image', 'url(' + backgroundImg[i] + ')');
     clickCount++;
+    $("#play-cafe").click(function () {
+    sound3.play(); // Start or resume from the current position.
+});
     })
   .click();
 })();

@@ -1,5 +1,5 @@
   
-  /* backgrounds + buttons */
+  
   button {
   font-size: 25px ;
   padding-inline: 20px;
@@ -9,12 +9,14 @@
    
 }
 
+.backgroundss {display: flex;}
 
 /* sticky notes */
 *{
   margin:auto;
   padding:0;
 }
+
 
 .darkBlue {
     position:absolute;
@@ -28,13 +30,15 @@
   box-shadow: 1px 1px 10px #888888;
 }
 
+
 .lightBlue {
  width:250px;
  height:235px;
  background-color: #fbabd7;
  margin-top:1px;
 }
- 
+
+  
 textarea {
   margin-left:2px;
   
@@ -42,12 +46,15 @@ textarea {
     background-color:transparent;
     border:none;
     overflow: hidden;
-    outline:none; 
+    outline:none;
+   
 }
+
 
 .index {
     z-index: 5;
 }
+
 
 .close {
   border: thin solid black;
@@ -61,29 +68,33 @@ textarea {
     font-size:13px;
 }
 
-
 /* timer */
 html {
   font-family: "Fira Sans", sans-serif;
   font-size: 30px;
   letter-spacing: 0.8px;
   min-height: 100vh;
-  color: #d8e9ef;  
+  color: #d8e9ef;
+  
 }
+
 
 h1 {
   margin: 0 auto 10px auto;
   color: #d8e9ef;
 }
 
+
 p {
   margin: 0;
 }
+
 
 .app-message {
   height: 20px;
   margin: 10px auto 20px auto;
 }
+
 
 .app-container {
   width: 150px;
@@ -94,6 +105,7 @@ p {
   padding: 20px;
 }
 
+
 .app-circle {
   position: relative;
   margin: 0 auto;
@@ -101,9 +113,11 @@ p {
   height: 200px;
 }
 
+
 .circle-shape {
   pointer-events: none;
 }
+
 
 .semi-circle {
   position: absolute;
@@ -112,6 +126,7 @@ p {
   box-sizing: border-box;
   border: solid 15px;
 }
+
 
 .left-side {
   top: 0;
@@ -124,6 +139,7 @@ p {
   z-index: 1;
 }
 
+
 .right-side {
   top: 0;
   left: 100px;
@@ -134,14 +150,17 @@ p {
   border-left: none;
 }
 
+
 .circle {
   border-color: #ffc2e6;
 }
+
 
 .circle-mask {
   border-color: #bb58ec;
   ;
 }
+
 
 .app-counter-box {
   font-family: "Droid Sans Mono", monospace;
@@ -150,6 +169,7 @@ p {
   top: 50px;
   color: #d8e9ef;
 }
+
 
 .btn-start {
   position: relative;
@@ -163,6 +183,11 @@ p {
   color: #d8e9ef;
 }
 
+
 button:hover {
   color: #90c0d1;
 }
+
+/* sounds */ 
+.controls {display: flex;}
+
