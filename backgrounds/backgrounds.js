@@ -50,8 +50,8 @@ const appTimer = () => {
   }
 };
 
-
 startBtn.addEventListener("click", appTimer);
+
 //backgrounds 
 
 //forest
@@ -110,6 +110,21 @@ startBtn.addEventListener("click", appTimer);
 })();
 
 //cafe
+(function(){
+  var clickCount = 0;
+  var backgroundImg = [
+   'cafebg.jpg',
+   'cafebg2.jpg',
+   'cafebg3.jpg'
+  ];
+
+  $("#div4").on('click', function(){
+    var i = clickCount % backgroundImg.length;
+    $('body').css('background-image', 'url(' + backgroundImg[i] + ')');
+    clickCount++;
+    })
+  .click();
+})();
 
 //sticky notes
 function limitTextareaLine(e) {
