@@ -86,8 +86,7 @@ html {
 
 
 h1 {
-  margin-left: 20px;
-  margin-right: 20px;
+  margin-left: -65px;
   color: #d8e9ef;
 }
 
@@ -176,6 +175,7 @@ p {
   position: relative;
   top: 50px;
   color: #d8e9ef;
+  margin-left: -70px;
 }
 
 
@@ -189,6 +189,7 @@ p {
   background: none;
   outline: none;
   color: #d8e9ef;
+  margin-left: -70px;
 }
 
 
