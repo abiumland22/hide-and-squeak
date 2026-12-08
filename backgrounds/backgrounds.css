@@ -87,6 +87,7 @@ html {
 h1 {
   margin-left: -65px;
   color: #d7f7f6;
+  white-space: nowrap;
 }
 
 
