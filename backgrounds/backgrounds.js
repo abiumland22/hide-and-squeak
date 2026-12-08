@@ -51,7 +51,6 @@ const appTimer = () => {
 };
 
 startBtn.addEventListener("click", appTimer);
-
 //backgrounds 
 
 //forest
