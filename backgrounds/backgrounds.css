@@ -9,7 +9,10 @@
    
 }
 
-.backgroundss {display: flex;}
+.backgroundss {display: flex;
+margin: 10px;
+padding: 100px;
+font-size: 30px;}
 
 /* sticky notes */
 *{
@@ -80,7 +83,7 @@ html {
 
 
 h1 {
-  margin: 0 auto 10px auto;
+  margin: 5px auto 5px auto;
   color: #d8e9ef;
 }
 
