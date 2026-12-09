@@ -58,12 +58,8 @@ let sound3 = $("#cafe")[0];
 let sound4 = $("#city")[0];
 
 $("#pause-button").click(function () {
-  function stopaudio(){
-    sound1.pause();
-    sound2.pause();
-    sound3.pause();
-    sound4.pause();
-    ; }// Keep the current playback position.
+     sound1.pause(); sound2.pause(); sound3.pause(); sound4.pause(); ;
+    sound1.currentTime = 0; sound2.currentTime = 0; sound3.currentTime = 0; sound4.currentTime = 0;// Keep the current playback position.
 });
 
 //forest
