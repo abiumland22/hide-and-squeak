@@ -11,7 +11,7 @@
 
 .backgroundss {
   display: flex;
-margin-left: 0px;
+margin-left: 25px;
 margin-right: 250px;
   padding: 10px;}
 
@@ -191,7 +191,7 @@ p {
   background: none;
   outline: none;
   color: #d8e9ef;
-  margin-left: 70px;
+  margin-left: 80px;
 }
 
 
