@@ -56,6 +56,10 @@ let sound1 = $("#beach")[0];
 let sound2 = $("#forest")[0];
 let sound3 = $("#cafe")[0];
 let sound4 = $("#city")[0];
+
+$("#pause-button").click(function () {
+    sound.pause(); // Keep the current playback position.
+});
 //forest
 (function(){
   var clickCount = 0;
